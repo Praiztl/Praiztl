@@ -17,7 +17,7 @@
 </pre>
 
 <a href="https://github.com/Praiztl">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=00E5FF&center=true&vCenter=true&width=760&height=45&lines=Backend+Engineer+%40+Zest+Payments+%28Stanbic+IBTC%29;Payment+infrastructure+with+Java+%26+Spring+Boot;Machine+Learning+%2C+Data+Science+%26+AI+Governance;Open+source+contributor+%40+Apache+Fineract+%26+Spring" alt="Tochukwu Chikezie" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=00E5FF&center=true&vCenter=true&width=760&height=45&lines=Backend+Engineer+%40+Zest+Payments+%28Stanbic+IBTC%29;Payment+infrastructure+with+Java+%26+Spring+Boot;Machine+Learning+%2C+Data+Science+%26+AI+Governance;Open+source+contributor+%40+Keycloak+%26+Apache+Fineract" alt="Tochukwu Chikezie" />
 </a>
 
 <p>
@@ -43,7 +43,7 @@
 - 🧱 Building infrastructure with **[Lýseis Labs](https://lyseis.io)**
 - 🧠 Backend engineering, data science and machine learning, with certifications in **AI Governance** and **Data Governance**
 - 🎓 First Class B.Sc. Computer Science (Babcock University) · MIM in progress (Ahmadu Bello University) · Guest Speaker, Pan-Atlantic University
-- 🌍 Currently contributing to **[Apache Fineract](https://github.com/apache/fineract)**, the open source core banking platform
+- 🌍 Open source contributor to **[Keycloak](https://github.com/keycloak/keycloak)** (identity & access management) and **[Apache Fineract](https://github.com/apache/fineract)** (core banking)
 
 > 🔒 Most of my day-to-day engineering lives in private organization repositories, so this profile is mainly where my side projects and experiments end up.
 
@@ -79,6 +79,16 @@
 | [**School Management API**](https://github.com/Praiztl/school-management-system) | RESTful API with role-based access control and tests | Node.js, Express, MongoDB, JWT |
 | [**Verity Field Manual**](https://lyseis-labs.github.io/verity-manual/) | Public field manual for Lýseis Verity | Docs, GitHub Pages |
 | [**Hate Speech ML**](https://github.com/REACHVERSE/hate-speech-ml) | Text classification pipeline for detecting hate speech | Python, ML |
+
+---
+
+### 🌱 Recent open-source contributions
+
+Merged into [**keycloak/keycloak**](https://github.com/keycloak/keycloak), the open-source identity and access management platform:
+
+- [Pass `redirect_uri` in organization invite registration links](https://github.com/keycloak/keycloak/pull/55428)
+- [Report an error when sharing a resource fails in the account console](https://github.com/keycloak/keycloak/pull/55510)
+- [Reject a negative Max Clients value in the client-registration policy](https://github.com/keycloak/keycloak/pull/55820)
 
 ---
 
